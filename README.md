@@ -1,1 +1,1 @@
-# hivemind-smart-onboarding
+ hivemind-smart-onboarding
