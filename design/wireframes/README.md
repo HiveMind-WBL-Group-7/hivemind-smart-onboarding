@@ -1,36 +1,43 @@
-# Low-Fidelity Wireframes – Trello Product Roadmap Redesign
+# HiveMind Smart Onboarding Wireframes
 
 1. Overview
-These low-fidelity wireframes redesign the Trello Product Roadmap to make the interface easier to understand and navigate for first-time and non-technical users.
 
-The redesign focuses on simplifying the existing Trello experience, providing clearer navigation, understandable terminology and an accessible task-management workflow.
+These low-fidelity wireframes show the proposed HiveMind Smart Onboarding system.
 
-2. Figma Prototype
+The system is designed to support new starters throughout the wider onboarding journey, not only during Day 1 or Week 1.
 
-[View the Interactive Low-Fidelity Prototype]    https://www.figma.com/make/saRmBwq5hoSlI2gkN28ixO/Redesign-Interface?t=DrV8WZx6ZugzukR9-20&fullscreen=1
+2. Main Screens
 
- Wireframe Screens
+The wireframes include:
 
-The prototype includes:
+- Welcome and personalised onboarding overview
+- Recommended next steps
+- Role-specific onboarding tasks
+- AI onboarding assistant with trusted source links
+- Documents and training resources
+- Progress tracking
+- Smart reminders
+- Help and manager support
+- Feedback and check-ins
 
-- Welcome / onboarding screen
-- Product Roadmap board
-- Add Task screen
-- Task Detail screen
-- Search and Filter screen
-- Project Progress screen
+3. Smart Features
 
-3. UX Documentation
+# AI Onboarding Assistant
 
-The Figma prototype also includes:
+The assistant helps users find onboarding information and shows trusted source links so users can understand where the information came from.
 
-- Information Architecture diagram
-- Critical User Flows
-- Design Rationale
-- Accessibility considerations
+# Personalised Next-Step Recommendations
 
-4. Key Improvements
+The system recommends the next task based on the user’s role, completed activities and onboarding progress.
 
-The redesign introduces clearer task stages, simplified controls, plain-English terminology, improved search and filtering, visible project progress and guidance for first-time users.
+# Smart Reminders
 
-The design is presented as a low-fidelity wireframe so that the focus remains on information architecture, navigation, user flow and usability rather than visual styling.
+Users receive reminders for incomplete or upcoming onboarding tasks.
+
+4. Design Goal
+
+The goal is to reduce confusion, make information easier to find and help new starters understand what they should do next.
+
+5. Prototype Status
+
+These are low-fidelity wireframes. They will be reviewed through usability testing before the high-fidelity prototype is completed.
