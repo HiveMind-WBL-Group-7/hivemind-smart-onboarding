@@ -1,0 +1,45 @@
+Participant Testing Notes
+
+Tester
+
+Team Member: P03
+
+Test Participant
+
+Participant ID:TP04
+
+Job Role:HR Assistant
+
+Tasks Completed
+
+| Task | Completed | Time Taken |
+|------|-----------|------------|
+| Find the next onboarding task | ✅ Yes | 38 seconds |
+| Use the AI Assistant and view the trusted source | ✅ Yes | 1 minute 12 seconds |
+| Find the HR/IT support contact | ✅ Yes | 42 seconds |
+| Check onboarding progress | ✅ Yes | 31 seconds |
+
+Errors or Confusion
+
+- Initially expected the progress tracker to be displayed on the dashboard.
+- Suggested that the AI Assistant button should be slightly more prominent.
+
+Comments
+
+- The onboarding journey was easy to follow.
+- The trusted source links increased confidence in the AI responses.
+- The dashboard provided a clear overview of tasks and progress.
+
+Ease Rating
+
+5/5
+
+### Confidence Rating
+
+4/5
+
+Changes Made After Feedback
+
+- Added a progress summary card to the dashboard.
+- Increased the visibility of the AI Assistant button.
+- Improved navigation labels for quicker access to key features.
