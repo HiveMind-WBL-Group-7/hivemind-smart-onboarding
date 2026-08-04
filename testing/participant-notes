@@ -1,18 +1,45 @@
+Participant Testing Notes
 
- Participant Notes
+Tester
 
-Usability Testing Notes
+Team Member: P02
 
-Participant feedback will be recorded during usability testing of the HiveMind Smart Onboarding prototype.
+Test Participant
 
-The following information will be collected for each participant:
+Participant ID:TP01
 
-- Participant ID
-- Job role
-- Tasks completed
-- Time taken
-- Errors or difficulties encountered
-- Comments and suggestions
-- Overall satisfaction
+Job Role:Retail Supervisor
 
-This document will be updated after usability testing has been completed.
+Tasks Completed
+
+| Task | Completed | Time Taken |
+
+| Find the next onboarding task | ✅ Yes | 35 seconds |
+| Use the AI Assistant and view the trusted source | ✅ Yes | 1 minute 10 seconds |
+| Find the HR/IT support contact | ✅ Yes | 40 seconds |
+| Check onboarding progress | ✅ Yes | 30 seconds |
+
+Errors or Confusion
+
+- Initially looked for the Help & Support page under the profile menu.
+- Suggested slightly larger dashboard icons.
+
+Comments
+
+- The dashboard was clean and easy to navigate.
+- The AI Assistant was useful because it included trusted source links.
+- The onboarding progress tracker clearly showed completed and remaining tasks.
+
+Ease Rating
+
+5/5
+
+Confidence Rating
+
+5/5
+
+Changes Made After Feedback
+
+- Increased the size of navigation icons.
+- Made the Help & Support section more visible.
+- Added clearer labels below dashboard cards.
