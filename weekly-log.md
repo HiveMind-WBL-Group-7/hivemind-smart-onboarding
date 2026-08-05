@@ -124,3 +124,40 @@ Problems / Blockers
   2. User flows creation.
   3. Low-fidelity wireframes design.
   4. UI design in Figma to begin.
+Week 4 – Prototype Testing, Validation and Final Preparation
+
+ Dates
+
+04 August 2026 – 06 August 2026
+
+Activities Completed
+
+During Week 4, the team focused on validating the HiveMind Smart Onboarding prototype through usability testing and preparing the project for the final presentation.
+
+The prototype was tested with working professionals who completed a series of onboarding-related tasks, including finding their next onboarding task, using the AI Assistant, locating HR and IT support contacts, and checking their onboarding progress. Feedback from participants was recorded and analysed to identify usability issues and opportunities for improvement.
+
+The team also completed the validation report, participant testing notes, and updated the GitHub repository with the required testing documentation and supporting evidence.
+
+ Testing Outcomes
+
+The usability testing showed that participants were able to complete the main onboarding tasks successfully. Users found the dashboard easy to navigate, appreciated the AI Assistant with trusted source links, and found the onboarding progress tracker useful for understanding completed and remaining tasks.
+
+The testing also highlighted several improvements, including increasing the size of dashboard icons, improving navigation labels, making the Help and Support section easier to locate, and introducing reminder notifications for incomplete onboarding tasks.
+
+ Team Contributions
+
+- Conducted usability testing with workplace participants.
+- Collected and documented participant feedback.
+- Completed participant testing notes.
+- Produced the validation report.
+- Updated GitHub documentation and repository structure.
+- Reviewed the prototype based on user feedback.
+- Prepared presentation materials for the final project demonstration.
+
+Challenges
+
+One of the main challenges was organising prototype testing within a limited timeframe while ensuring participants had relevant workplace experience. The team also worked to ensure that all documentation remained consistent across the GitHub repository.
+
+Reflection
+
+Week 4 demonstrated the importance of validating design decisions with real users. The participant feedback confirmed that the proposed Smart Onboarding solution addressed many common onboarding challenges while also identifying practical improvements that could enhance the overall user experience. The testing process increased the team's confidence that the prototype successfully met the project objectives and was ready for presentation.
