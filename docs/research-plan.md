@@ -1,47 +1,39 @@
-Research Plan
+Interview Allocation
 
-Research Overview
+The interview responsibilities were divided among the team to ensure a diverse range of workplace experiences was captured. Each team member conducted one semi-structured interview with a working professional from a different industry. Before every interview, participants were informed about the purpose of the research, gave permission for the interview to be recorded, and were assured that their identity would remain anonymous. The recordings were transcribed and analysed using thematic analysis to identify common onboarding challenges and opportunities for improvement.
 
-The HiveMind Smart Onboarding project was developed using a user-centred design approach. The research focused on understanding the challenges employees experience during workplace onboarding and identifying opportunities to improve the process through a smart onboarding solution.
+| Participant ID | Interview Conducted By | Participant Type / Job Role | Interview Date |
+|----------------|------------------------|-----------------------------|----------------|
+| P01 | Mahir Foysal Maruf | Junior Systems Administrator (Finance & Business Services – Internal IT Department) | 08 July 2026 |
+| P02 | Sadia Zakir | Business Analyst (Global Management Consulting Firm) | 08 July 2026 |
+| P03 | Toriqul Islam Siam | IT Support Analyst | 08 July 2026 |
+| P04 | MD Khaled Hasan | Restaurant Supervisor | 15 July 2026 |
+| P05 | Raihan Hossain | Security Officer / Door Supervisor (Drake Defence Solutions Ltd.) | 08 July 2026 |
+| P06 | Kamruzzaman Sohel | Room Attendant (Maldron Hotel) | 08 July 2026 |
 
-Interview Team
+How the Interview Evidence Was Used
 
-| Team Member | Responsibility |
-|--------------|----------------|
-| P01 | Conducted interviews and coordinated research |
-| P02 | Conducted interviews and collected participant feedback |
-| P03 | Conducted interviews and documented findings |
-| P04 | Conducted interviews and analysed responses |
-| P05 | Conducted interviews and supported data analysis |
-| P06 | Conducted interviews and reviewed research findings |
+After completing all six interviews, the recordings were transcribed and reviewed by the team. The interview findings were compared to identify recurring themes, common pain points, and user needs across different industries.
 
-Participants
+The evidence collected from the interviews was used to:
 
-The interviews were completed with six workplace participants from different professional backgrounds, including retail, customer service, administration and office environments.
+- Identify the main challenges employees experience during workplace onboarding.
+- Understand how employees search for workplace information and support.
+- Compare onboarding experiences across different job roles and industries.
+- Develop user pain points and design hypotheses.
+- Define project success metrics.
+- Inform the Information Architecture and User Journey Map.
+- Design the HiveMind Smart Onboarding prototype.
 
-Interview Dates
+The interview findings directly influenced the final solution by supporting the inclusion of:
 
-The interviews were conducted during Week 1 of the project and each interview lasted approximately 20 minutes.
+- AI Onboarding Assistant with trusted source links.
+- Personalised onboarding pathways.
+- Smart reminders and notifications.
+- Role-specific onboarding content.
+- Central Knowledge Hub.
+- Onboarding progress tracking.
+- HR and IT contact directory.
+- Clear Day 1 and Week 1 onboarding guidance.
 
-Research Method
-
-The group used semi-structured interviews. Each participant was asked the same core questions while allowing follow-up questions where necessary. This approach helped us collect consistent data while also understanding each participant's personal onboarding experience.
-
-Evidence Analysis
-
-After completing all interviews, the team reviewed every transcript and identified common themes and recurring pain points. Similar responses were grouped together to produce a pain point synthesis, which was then used to create hypotheses and define project success metrics.
-
-How Research Informed the Prototype
-
-The research findings directly influenced the design of the HiveMind Smart Onboarding prototype. Participants highlighted confusion about onboarding tasks, difficulty finding support contacts, and uncertainty about company information. These findings led to the inclusion of:
-
-- Personalised onboarding journey
-- AI Assistant with trusted source links
-- Smart onboarding progress tracker
-- Central knowledge hub
-- Easy access to HR and IT support
-- Smart reminders and notifications
-
-Ethics and Privacy
-
-All interview participants remained anonymous by using participant IDs. Personal information was not recorded, and interview data was used only for educational purposes.
+All participants remained anonymous throughout the project and were identified only by participant IDs (P01–P06) to protect their privacy.
