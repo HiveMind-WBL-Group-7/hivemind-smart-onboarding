@@ -1,6 +1,6 @@
-# HiveMind Smart Onboarding
+HiveMind Smart Onboarding
 
-## Project Overview
+Project Overview
 
 HiveMind Smart Onboarding is a UX project designed to improve the onboarding experience for new employees.
 
@@ -8,7 +8,8 @@ The proposed system helps new starters understand what they need to do, find tru
 
 The project is based on user interviews, research synthesis, journey mapping, information architecture, wireframes and usability testing.
 
-## Main Problems Identified
+
+Main Problems Identified
 
 The research identified several common onboarding problems:
 
@@ -20,58 +21,65 @@ The research identified several common onboarding problems:
 - Limited manager support
 - Concerns about trusting AI-generated guidance
 
-## Proposed Solution
+
+Proposed Solution
 
 The HiveMind Smart Onboarding system includes:
 
 - Personalised onboarding plans
-- AI onboarding assistant
+- AI Onboarding Assistant
 - Trusted source links
 - Smart reminders
 - Role-specific tasks and training
 - Progress tracking
-- Manager, buddy, HR and IT support
+- Manager, Buddy, HR and IT support
 
-## Smart Features
 
-### AI Onboarding Assistant
+Smart Features
+
+ AI Onboarding Assistant
 
 The AI Assistant helps users find onboarding information and provides trusted company source links.
 
-### Personalised Next Steps
+Personalised Next Steps
 
-The system recommends the next activity based on the user’s role and completed tasks.
+The system recommends the next activity based on the user's role and completed tasks.
 
-### Smart Reminders
+Smart Reminders
 
 The system reminds users about incomplete tasks, deadlines and important onboarding activities.
 
-## Repository Structure
 
-- `delivery/` – presentation and final delivery files
-- `design/` – information architecture, journey map, wireframes and high-fidelity designs
-- `docs/` – research plan, hypotheses, decisions and success metrics
-- `research/` – interview transcripts, notes and research synthesis
-- `tech/` – technical documentation and source files
-- `testing/` – usability tasks, test script and participant notes
-- `weekly-log.md` – weekly team progress and contributions
+Repository Structure
 
-## Figma Prototype
+- `delivery/` – Presentation and final delivery files
+- `design/` – Information architecture, journey map, wireframes and high-fidelity designs
+- `docs/` – Research plan, hypotheses, decisions and success metrics
+- `research/` – Interview transcripts, notes and research synthesis
+- `tech/` – Technical documentation and source files
+- `testing/` – Usability tasks, test script and participant notes
+- `weekly-log.md` – Weekly team progress and contributions
 
-The HiveMind Smart Onboarding prototype is available using the link below:
 
-view the prototype https://feed-evict-88893282.figma.site/
+Figma Prototype
 
-## Team Members
+The HiveMind Smart Onboarding prototype is available below:
 
-- P01 – Mahir(PROJECT LEAD) 
-- P02 – Sadia(UX RESEARCH AND VALIDATION LEAD) 
-- P03 – SIAM(UX/INFORMATION ARCHITECTURE DESIGNER) 
-- P04 – KHALKED(UI/PROTOTYPE DEVELOPER) 
-- P05 – RAIHAN(DOCUMENTATION AND EVIDENCE LEAD)
-- P06 – SOHEL(TECHNICAL/FEASIBILITY LEAD) 
+Prototype Link: https://feed-evict-88893282.figma.site/
 
-## Project Status
+
+Team Members
+
+| Student Name | Project Role |
+|--------------|--------------|
+| Mahir Foysal Maruf | Project Lead |
+| Sadia Zakir | UX Research and Validation Lead |
+| Toriqul Islam Siam | UX / Information Architecture Designer |
+| Md Khaled Hasan | UI / Prototype Developer |
+| Raihan Hossain | Documentation and Evidence Lead |
+| Kamruzzaman Sohel | Technical / Feasibility Lead |
+
+Project Status
 
 The project currently includes:
 
@@ -79,9 +87,11 @@ The project currently includes:
 - Pain-point synthesis
 - Design hypotheses
 - Success metrics
+- Research plan
 - Current vs Future Journey Map
 - Information Architecture
 - Low-fidelity wireframes
+- High-fidelity prototype
 - Usability testing documents
-
-The next stage includes high-fidelity design, prototype testing and final design impro
+- Validation report
+- Figma interactive prototype
